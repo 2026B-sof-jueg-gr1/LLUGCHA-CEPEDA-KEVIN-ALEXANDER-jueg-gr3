@@ -2,41 +2,31 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <meta name="theme-color" content="#05060f">
-  <meta name="description" content="NEON CLASH — juego de peleas 2D hecho con Phaser 3. Taller Práctico de despliegue en GitHub Pages.">
-  <meta property="og:title" content="NEON CLASH — Cyber Fighting">
-  <meta property="og:description" content="Juego de peleas 2D hecho con Phaser 3. Elige tu luchador y domina la arena del Sector 07.">
-  <meta property="og:type" content="website">
-  <title>NEON CLASH — Cyber Fighting | Phaser 3</title>
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="preload" href="assets/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/rajdhani-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070708">
+  <title>El Espectro — Un caso para Julián Vance</title>
+  <script src="vendor/phaser.min.js"></script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="loading">
-    <div class="loader">
-      <div class="loader-mark"><span>NC</span></div>
-      <h1>NEON <span>CLASH</span></h1>
-      <div class="loader-bar"><i></i></div>
-      <p>CARGANDO SISTEMA DE COMBATE</p>
-    </div>
+  <div id="game-container" aria-label="El Espectro, juego de investigación psicológica"></div>
+
+  <!-- Capas cinematográficas: no capturan clics. -->
+  <div id="fx" aria-hidden="true">
+    <div class="grain"></div>
+    <div class="vignette"></div>
+    <div class="scanlines"></div>
+    <div class="scratches"></div>
+    <div class="letterbox top"></div>
+    <div class="letterbox bottom"></div>
+    <div class="sanity-wash"></div>
   </div>
 
-  <main id="game" aria-label="Juego NEON CLASH"></main>
+  <div id="boot" aria-live="polite">
+    <div class="boot-mark">EV</div>
+    <div class="boot-text">Abriendo el expediente…</div>
+  </div>
 
-  <div id="rotate-hint">↻ GIRA EL DISPOSITIVO PARA UNA MEJOR EXPERIENCIA</div>
-
-  <noscript>
-    <div class="noscript">NEON CLASH necesita JavaScript para funcionar.</div>
-  </noscript>
-
-  <script src="vendor/phaser.min.js"></script>
-  <script src="js/config.js"></script>
-  <script src="js/audio.js"></script>
-  <script src="js/fighter.js"></script>
-  <script src="js/scenes.js"></script>
-  <script src="game.js"></script>
+  <script type="module" src="src/game.js"></script>
 </body>
 </html>
