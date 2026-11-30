@@ -1,4 +1,4 @@
-name: Deploy NEON CLASH to GitHub Pages
+name: Deploy EL ESPECTRO to GitHub Pages
 
 on:
   push:
@@ -27,4 +27,4 @@ jobs:
           publish_branch: gh-pages
           user_name: github-actions[bot]
           user_email: 41898282+github-actions[bot]@users.noreply.github.com
-          commit_message: "deploy: update NEON CLASH"
+          commit_message: "deploy: update EL ESPECTRO"

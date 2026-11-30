@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070708">
+  <title>El Espectro — Un caso para Julián Vance</title>
+  <script src="vendor/phaser.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container" aria-label="El Espectro, juego de investigación psicológica"></div>
+
+  <!-- Capas cinematográficas: no capturan clics. -->
+  <div id="fx" aria-hidden="true">
+    <div class="grain"></div>
+    <div class="vignette"></div>
+    <div class="scanlines"></div>
+    <div class="scratches"></div>
+    <div class="letterbox top"></div>
+    <div class="letterbox bottom"></div>
+    <div class="sanity-wash"></div>
+  </div>
+
+  <div id="boot" aria-live="polite">
+    <div class="boot-mark">EV</div>
+    <div class="boot-text">Abriendo el expediente…</div>
+  </div>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
